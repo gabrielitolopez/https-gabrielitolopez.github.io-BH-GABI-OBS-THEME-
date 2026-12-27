@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BH GABI | OBS Overlay</title>
+<style>
+:root{--blue:#087cff;--cyan:#00d9ff;--dark:#020817}
+*{box-sizing:border-box}
+html,body{margin:0;width:100%;height:100%;overflow:hidden;background:transparent}
+body{font-family:Arial,Helvetica,sans-serif;color:white}
+#root{position:relative;width:100vw;height:100vh;overflow:hidden;background:transparent}
+.scene{position:absolute;inset:0;display:none}
+.scene.on{display:block}
+.cover{width:100%;height:100%;object-fit:fill}
+/* Gameplay overlay: transparent center leaves the game visible underneath. */
+#game .frame{position:absolute;inset:0;width:100%;height:100%;object-fit:fill;pointer-events:none}
+#game .tag{position:absolute;left:2.5%;top:3%;font-weight:1000;font-size:clamp(18px,2.8vw,44px);font-style:italic;letter-spacing:1px;text-shadow:0 0 8px var(--cyan),0 0 22px var(--blue)}
+#game .social{position:absolute;left:2%;right:2%;bottom:2%;min-height:7.5%;display:flex;align-items:center;justify-content:space-evenly;gap:1%;padding:8px 1.5%;border:2px solid var(--blue);border-radius:15px;background:linear-gradient(90deg,rgba(0,15,48,.94),rgba(0,0,0,.9));box-shadow:0 0 14px var(--blue),inset 0 0 12px rgba(0,160,255,.25)}
+#game .social span{font-size:clamp(9px,1.25vw,19px);font-weight:900;white-space:nowrap;text-shadow:0 0 7px var(--cyan)}
+#game .chat-title{position:absolute;right:2.5%;top:8%;width:23%;text-align:center;font-size:clamp(15px,1.8vw,27px);font-weight:1000;font-style:italic;text-shadow:0 0 9px var(--cyan)}
+#game .chat-frame{position:absolute;right:2%;top:13%;width:24%;height:64%;border:3px solid var(--blue);border-radius:17px;background:rgba(0,10,30,.13);box-shadow:0 0 18px var(--blue),inset 0 0 18px rgba(0,140,255,.15)}
+/* Browser-source scene pages */
+#starting .cover,#pause .cover,#ending .cover,#chat .cover,#alerts .cover,#socials .cover,#logo .cover{width:100%;height:100%}
+#help{position:absolute;left:50%;bottom:2%;transform:translateX(-50%);font-size:12px;color:#bfeaff;background:rgba(0,0,0,.65);padding:6px 10px;border-radius:8px;display:none}
+</style>
+</head>
+<body>
+<div id="root">
+  <section id="game" class="scene">
+    <img class="frame" src="assets/01b_Gameplay_Overlay_Transparent_Center.png" alt="">
+    <div class="tag">BH GABI</div>
+    <div class="chat-title">CHAT EN VIVO</div>
+    <div class="chat-frame"></div>
+    <div class="social">
+      <span>▶ YouTube · BH GABI</span>
+      <span> Twitch · bh_gabi</span>
+      <span>◎ Instagram · gabrielitolopez8365</span>
+      <span>♪ TikTok · @BH GABI</span>
+      <span>Kick · CHEGABI</span>
+    </div>
+  </section>
+  <section id="starting" class="scene"><img class="cover" src="assets/02_Starting_Soon.png" alt="Comenzamos en breve"></section>
+  <section id="pause" class="scene"><img class="cover" src="assets/04_Pause_Screen.png" alt="Pausa"></section>
+  <section id="ending" class="scene"><img class="cover" src="assets/05_Ending_Screen.png" alt="Gracias por ver"></section>
+  <section id="chat" class="scene"><img class="cover" src="assets/03_Chat_Frame.png" alt="Marco de chat"></section>
+  <section id="alerts" class="scene"><img class="cover" src="assets/06_Alerts.png" alt="Alertas"></section>
+  <section id="socials" class="scene"><img class="cover" src="assets/07_Social_Panels.png" alt="Redes sociales"></section>
+  <section id="logo" class="scene"><img class="cover" src="assets/08_BH_GABI_Logo.png" alt="Logo BH GABI"></section>
+  <div id="help">BH GABI · Overlay para OBS Studio</div>
+</div>
+<script>
+const valid=["game","starting","pause","ending","chat","alerts","socials","logo"];
+const query=new URLSearchParams(location.search);
+const chosen=(query.get("scene")||"game").toLowerCase();
+const active=valid.includes(chosen)?chosen:"game";
+document.getElementById(active).classList.add("on");
+if(query.get("help")==="1") document.getElementById("help").style.display="block";
+</script>
+</body>
+</html>

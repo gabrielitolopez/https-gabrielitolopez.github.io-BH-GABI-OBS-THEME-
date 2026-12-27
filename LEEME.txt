@@ -1,0 +1,29 @@
+BH GABI — PAQUETE VISUAL PARA OBS STUDIO
+==========================================
+
+Estilo: azul eléctrico / negro / anime / dragón
+Formato de referencia: horizontal 16:9
+Uso previsto: Free Fire sin cámara
+
+ARCHIVOS
+- 01_Gameplay_Overlay.png: panel de juego completo (referencia visual).
+- 01b_Gameplay_Overlay_Transparent_Center.png: variante con el área central oscura despejada.
+- 02_Starting_Soon.png: pantalla "Comenzamos en breve".
+- 03_Chat_Frame.png: marco visual para colocar el chat como fuente de navegador.
+- 04_Pause_Screen.png: pantalla de pausa.
+- 05_Ending_Screen.png: pantalla de despedida.
+- 06_Alerts.png: panel de alertas de ejemplo.
+- 07_Social_Panels.png: paneles de redes y accesos.
+- 08_BH_GABI_Logo.png: logo/branding.
+
+CONFIGURACIÓN RECOMENDADA
+1. En OBS, crear una escena llamada "FREE FIRE".
+2. Agregar "Captura de juego" o "Captura de ventana" como fuente principal.
+3. Agregar 01b_Gameplay_Overlay_Transparent_Center.png como fuente de imagen por encima del juego.
+4. Para "COMENZAMOS", "PAUSA" y "DESPEDIDA", crear escenas separadas y agregar el PNG correspondiente como fuente de imagen.
+5. Para el chat, agregar una fuente "Navegador" con la URL del chat de tu plataforma y colocarla dentro del marco.
+6. Para alertas reales, conectar una fuente de navegador del servicio de alertas que uses; 06_Alerts.png es un panel gráfico de muestra, no genera alertas por sí solo.
+
+NOTA
+Estos PNG son recortes de una lámina de diseño, no archivos vectoriales ni una colección de escenas OBS ya importada.
+La resolución de cada recorte depende del tamaño de la lámina original. Ajustá cada imagen a la escena 1920x1080 en OBS.

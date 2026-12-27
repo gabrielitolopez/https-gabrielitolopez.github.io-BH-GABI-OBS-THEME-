@@ -1,0 +1,39 @@
+BH GABI — PÁGINA WEB PARA OBS STUDIO
+
+CONTENIDO
+- index.html: página web con escenas seleccionables por URL.
+- assets/: imágenes PNG del paquete visual.
+- No requiere instalar programas ni extensiones.
+
+PUBLICAR EN GITHUB PAGES
+1) Crea un repositorio público llamado BH-GABI-OBS-THEME.
+2) Sube index.html y la carpeta assets completa a la raíz del repositorio.
+3) Ve a Settings > Pages.
+4) En Build and deployment selecciona Deploy from a branch.
+5) Selecciona la rama main y la carpeta /(root), y guarda.
+6) Espera a que GitHub Pages indique que el sitio está publicado.
+
+URL BASE PREVISTA (solo funcionará después de publicar):
+https://gabrielitolopez.github.io/BH-GABI-OBS-THEME/
+
+URLS PARA FUENTE NAVEGADOR DE OBS (después de publicar):
+Gameplay: https://gabrielitolopez.github.io/BH-GABI-OBS-THEME/?scene=game
+Comenzamos: https://gabrielitolopez.github.io/BH-GABI-OBS-THEME/?scene=starting
+Pausa: https://gabrielitolopez.github.io/BH-GABI-OBS-THEME/?scene=pause
+Despedida: https://gabrielitolopez.github.io/BH-GABI-OBS-THEME/?scene=ending
+Chat: https://gabrielitolopez.github.io/BH-GABI-OBS-THEME/?scene=chat
+Alertas: https://gabrielitolopez.github.io/BH-GABI-OBS-THEME/?scene=alerts
+Redes: https://gabrielitolopez.github.io/BH-GABI-OBS-THEME/?scene=socials
+Logo: https://gabrielitolopez.github.io/BH-GABI-OBS-THEME/?scene=logo
+
+CONFIGURAR EN OBS
+1) Abre OBS Studio y crea una escena.
+2) En Fuentes pulsa + > Navegador.
+3) Pega la URL de la escena que quieras.
+4) Define ancho 1920 y alto 1080.
+5) Para gameplay, coloca la captura de Free Fire debajo de la fuente del overlay.
+6) Para las pantallas starting/pausa/despedida, usa la URL correspondiente como fuente de navegador.
+
+IMPORTANTE
+El proyecto está preparado, pero no está publicado en internet. La URL base solo estará activa luego de subir los archivos y habilitar GitHub Pages.
+Las alertas y el chat reales requieren conectar el proveedor de alertas/chat de tu plataforma; los paneles gráficos no generan eventos por sí solos.
