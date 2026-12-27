@@ -1,0 +1,145 @@
+build-image version: 0ff1f19a493fffc84b503391d4575235a5671213 (noble-new-builds)
+buildbot version: 5b9bf8f50283e2510f7cd3cac108879f6a57bb08
+Fetching cached dependencies
+Failed to fetch cache, continuing with build
+Fetching build zip file
+Starting to prepare the repo for build
+Custom publish path detected. Proceeding with the specified path: 'dist/client'
+Custom build command detected. Proceeding with the specified command: 'npm run build'
+Installing dependencies
+mise by @jdx – installing 1 tool
+mise ⇢ python@3.14.3  6ms · already installed
+mise ████████████████ 1/1 · installed 0 tools · 1 already installed in 7ms
+mise ~/.config/mise/config.toml tools: python@3.14.3
+mise by @jdx – installing 1 tool
+mise ⇢ ruby@3.4.13  5ms · already installed
+mise ████████████████ 1/1 · installed 0 tools · 1 already installed in 5ms
+mise ~/.config/mise/config.toml tools: ruby@3.4.13
+mise by @jdx – installing 1 tool
+mise ⇢ go@1.26.2  3ms · already installed
+mise ████████████████ 1/1 · installed 0 tools · 1 already installed in 4ms
+mise ~/.config/mise/config.toml tools: go@1.26.2
+v22.24.0 is already installed.
+Now using node v22.24.0 (npm v10.9.9)
+Enabling Node.js Corepack
+No npm workspaces detected
+Installing npm packages using npm version 10.9.9
+npm warn deprecated whatwg-encoding@3.1.1: Use @exodus/bytes instead for a more spec-conformant and faster implementation
+npm warn deprecated @opentelemetry/sdk-trace-node@2.12.0: Use @opentelemetry/sdk-trace package
+npm warn deprecated cron-parser@4.9.0: v4 is no longer maintained, upgrade to v5
+npm warn deprecated node-domexception@1.0.0: Use your platform's native DOMException instead
+npm warn deprecated glob@10.5.0: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
+npm warn deprecated @opentelemetry/sdk-trace-base@2.12.0: Use @opentelemetry/sdk-trace package
+added 959 packages in 11s
+npm packages installed
+Successfully installed dependencies
+Detected 1 framework(s)
+"tanstack-start" at version "1.168.60"
+Starting build script
+Section completed: initializing
+​
+Netlify Build                                                 
+────────────────────────────────────────────────────────────────
+​
+❯ Version
+  @netlify/build 37.11.3
+​
+❯ Flags
+  accountId: 6b2fe33c307030398d649235
+  baseRelDir: true
+  buildId: 6b2fec96863dae26f36dd49a
+  deployId: 6b2fec96863dae26f36dd49c
+  serverDistDir: /tmp/server-6b2fec96863dae26f36dd49c
+​
+❯ Current directory
+  /opt/build/repo
+​
+❯ Config file
+  /opt/build/repo/netlify.toml
+​
+❯ Context
+  production
+​
+build.command from netlify.toml                               
+────────────────────────────────────────────────────────────────
+​
+$ npm run build
+> build
+> vite build
+vite v7.3.7 building client environment for production...
+transforming...
+[plugin tanstack-start-core::server-fn:client] src/utils/ai.ts: /opt/build/repo/src/utils/ai.ts:65:30 createServerFn().inputValidator() is deprecated. Use createServerFn().validator() instead.
+✓ 2518 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/client/assets/styles-D9aAEQ12.css   24.13 kB │ gzip:   5.81 kB
+dist/client/assets/styles-Cvadqudb.css   38.66 kB │ gzip:   6.35 kB
+dist/client/assets/index-DPox31KY.js    390.85 kB │ gzip: 126.93 kB
+dist/client/assets/index-DTmKY7Yu.js    508.79 kB │ gzip: 156.85 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 5.27s
+vite v7.3.7 building ssr environment for production...
+transforming...
+[plugin tanstack-start-core::server-fn:ssr] src/utils/ai.ts?tss-serverfn-split: /opt/build/repo/src/utils/ai.ts?tss-serverfn-split:65:30 createServerFn().inputValidator() is deprecated. Use createServerFn().validator() instead.
+[plugin tanstack-start-core::server-fn:ssr] src/utils/ai.ts: /opt/build/repo/src/utils/ai.ts:65:30 createServerFn().inputValidator() is deprecated. Use createServerFn().validator() instead.
+"createRequestHandler", "defineHandlerCallback", "transformPipeableStreamWithRouter" and "transformReadableStreamWithRouter" are imported from external module "@tanstack/router-core/ssr/server" but never used in "node_modules/@tanstack/start-server-core/dist/esm/index.js".
+"RawStream" is imported from external module "@tanstack/router-core" but never used in "node_modules/@tanstack/start-client-core/dist/esm/index.js".
+"defaultSerovalDeserializerPlugins", "hydrate" and "json" are imported from external module "@tanstack/router-core/ssr/client" but never used in "node_modules/@tanstack/start-client-core/dist/esm/index.js".
+✓ 90 modules transformed.
+rendering chunks...
+dist/server/assets/start-HYkvq4Ni.js                        0.06 kB
+dist/server/assets/empty-plugin-adapters-BFgPZ6_d.js        0.13 kB
+dist/server/assets/_tanstack-start-manifest_v-BrPouRVF.js   0.45 kB
+dist/server/assets/flags-DfDNMuFz.js                        0.70 kB
+dist/server/assets/context-CJDDbRpn.js                      1.06 kB
+dist/server/assets/app-CVY6RHnj.js                          1.36 kB
+dist/server/assets/ai-R-WqLHvk.js                           7.59 kB
+dist/server/assets/router-BXdlC-Dw.js                      17.62 kB
+dist/server/assets/index-CyPbt0nn.js                       37.97 kB
+dist/server/server.js                                      76.00 kB
+4:34:55 PM [vite] ⬥ Netlify ✓ Wrote SSR entry point to .netlify/v1/functions/server.mjs
+✓ built in 798ms
+​
+(build.command completed in 8.4s)
+​
+Functions bundling                                            
+────────────────────────────────────────────────────────────────
+​
+Packaging Functions generated by your framework:
+ - server.mjs
+​
+​
+(Functions bundling completed in 8s)
+​
+Deploy site                                                   
+────────────────────────────────────────────────────────────────
+​
+Starting to deploy site from 'dist/client'
+Calculating files to upload
+0 new file(s) to upload
+1 new function(s) to upload
+Starting post processing
+Skipping form detection
+Post processing - header rules
+Post processing - redirect rules
+Post processing done
+Section completed: postprocessing
+Section completed: deploying
+Site deploy was successfully initiated
+​
+(Deploy site completed in 4.3s)
+​
+Netlify Build Complete                                        
+────────────────────────────────────────────────────────────────
+​
+(Netlify Build completed in 20.9s)
+Site is live ✨
+Caching artifacts
+Section completed: building
+Uploading cache of size 109.0MB
+Section completed: cleanup
+Finished processing build request in 40.026s
